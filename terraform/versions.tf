@@ -1,10 +1,10 @@
 terraform {
-    required_version = ">= 1.8.0"
+  required_version = ">= 1.8.0"
 
-    required_providers {
-        digitalocean = {
-            source  = "digitalocean/digitalocean"
-            version = ">= 2.95"
-        }
+  required_providers {
+    digitalocean = {
+      source  = "digitalocean/digitalocean"
+      version = ">= 2.95"
     }
+  }
 }
