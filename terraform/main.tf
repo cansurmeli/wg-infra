@@ -27,7 +27,7 @@ resource "digitalocean_droplet" "wireguard" {
   ]
 
   user_data = templatefile(
-    "$[path.module]/cloud-init.yaml.tftpl",
+    "${path.module}/cloud-init.yaml.tftpl",
     {
       admin_user = var.admin_user
       ssh_port   = var.ssh_port
