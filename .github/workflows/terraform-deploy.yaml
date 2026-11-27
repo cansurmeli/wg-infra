@@ -26,7 +26,7 @@ env:
 
 jobs:
   plan:
-    name: TErraform plan
+    name: Terraform Plan
     runs-on: ubuntu-latest
 
     defaults:
